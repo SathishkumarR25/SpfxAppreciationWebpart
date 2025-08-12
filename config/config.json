@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "spfx-appreciation-corner-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/spfxAppreciationCorner/SpfxAppreciationCornerWebPart.js",
+          "manifest": "./src/webparts/spfxAppreciationCorner/SpfxAppreciationCornerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SpfxAppreciationCornerWebPartStrings": "lib/webparts/spfxAppreciationCorner/loc/{locale}.js"
+  }
+}

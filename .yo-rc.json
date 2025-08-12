@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "appreciation-corner",
+    "libraryId": "675e9091-6e86-4af2-978c-961c601e5fe0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "Appreciation_Corner",
+    "solutionShortDescription": "Appreciation_Corner description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "appreciation-corner-client-side-solution",
+    "id": "675e9091-6e86-4af2-978c-961c601e5fe0",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Appreciation_Corner description"
+      },
+      "longDescription": {
+        "default": "Appreciation_Corner description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "appreciation-corner Feature",
+        "description": "The feature that activates elements of the appreciation-corner solution.",
+        "id": "d67acca7-d72a-41bc-9635-b934c3dc58e6",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/appreciation-corner.sppkg"
+  }
+}
